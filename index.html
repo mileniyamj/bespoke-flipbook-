@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+  />
+
+  <meta name="theme-color" content="#30302f" />
+
+  <title>Bespoke Portfolio</title>
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Page flip engine -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"
+    defer
+  ></script>
+
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+  <main class="viewer" id="viewer">
+
+    <!-- subtle brand -->
+    <div class="brand">
+      BESPOKE
+    </div>
+
+    <!-- book -->
+    <section class="book-stage">
+
+      <div id="book"></div>
+
+    </section>
+
+    <!-- controls -->
+    <div class="controls" id="controls">
+
+      <button
+        class="control-button"
+        id="previous"
+        aria-label="Previous page"
+      >
+        ←
+      </button>
+
+      <div class="page-count">
+        <span id="current-page">1</span>
+        <span class="divider">/</span>
+        <span id="total-pages">1</span>
+      </div>
+
+      <button
+        class="control-button"
+        id="next"
+        aria-label="Next page"
+      >
+        →
+      </button>
+
+      <span class="control-separator"></span>
+
+      <button
+        class="control-button fullscreen-button"
+        id="fullscreen"
+        aria-label="Fullscreen"
+      >
+        ⛶
+      </button>
+
+    </div>
+
+  </main>
+
+</body>
+</html>
